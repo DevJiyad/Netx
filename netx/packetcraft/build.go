@@ -31,7 +31,6 @@ type TCPFlags struct {
 	NS  bool
 }
 
-// Built-in Nmap-style scan presets
 var (
 	SYN    = TCPFlags{SYN: true}
 	FIN    = TCPFlags{FIN: true}
