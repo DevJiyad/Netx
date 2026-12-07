@@ -23,13 +23,13 @@ Building raw packet tools in Go normally forces you to write 90+ lines of ugly b
 * **Admin / Root Required:** Raw packet injection (`packetcraft`) requires Administrator rights on Windows (or `sudo` on Linux/macOS).
 * **Requires Npcap / libpcap:** Because `packetcraft` wraps `gopacket/pcap`, Windows users must have [Npcap](https://npcap.com) installed and CGO enabled.
 * **IPv4 Only (Currently):** Raw packet crafting currently targets IPv4 networks and standard `.1` gateway setups.
-
+* **Windows only no linux or mac-os
 
 
 ## Quick Start
 
 ```bash
-go get GITHUB_DOMAIN/DevJiyad/Netx
+go get github.com/DevJiyad/Netx
 ```
 
 ```go
