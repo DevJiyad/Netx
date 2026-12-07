@@ -20,7 +20,7 @@ Building raw packet tools in Go normally forces you to write 90+ lines of ugly b
 
 ### Cons
 * **Hides Core Networking Concepts:** Abstracting everything into 1 line hides ARP resolution, Ethernet/IP/TCP headers, and checksum math that every network engineer should eventually learn under the hood.
-* **Admin / Root Required:** Raw packet injection (`packetcraft`) requires Administrator rights on Windows (or `sudo` on Linux/macOS).
+* **Admin / Root Required:** Raw packet injection (`packetcraft`) requires Administrator rights on Windows.
 * **Requires Npcap / libpcap:** Because `packetcraft` wraps `gopacket/pcap`, Windows users must have [Npcap](https://npcap.com) installed and CGO enabled.
 * **IPv4 Only (Currently):** Raw packet crafting currently targets IPv4 networks and standard `.1` gateway setups.
 * **Windows Only (Currently):** Linux and macOS raw packet injection is not yet tested or supported.
