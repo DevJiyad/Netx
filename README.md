@@ -13,14 +13,13 @@ Building raw packet tools in Go normally forces you to write 90+ lines of ugly b
 * **Readable Code:** Chain methods like `.Protocol().Flags().To().Send()`—it reads like plain English.
 * **Full Control When Ready:** Drop down to raw bytes with `.Bytes()` or custom TCP flags whenever you want to learn how packets actually work.
 
-## Pros & Cons
-
 ### Pros
 * **1-Line Simplicity:** Turns complex `gopacket` layer serialization and ARP gateway lookups into single function calls.
 * **All-in-One Toolkit:** Combines standard `net` utilities (DNS, banners, TCP/UDP connect scans) with raw packet injection in one import.
 * **Full TCP Flag Control:** Supports all 9 official TCP flags (`SYN`, `FIN`, `XMAS`, `NULL`, `ACK`, `MAIMON`, `ECE`, `CWR`, `NS`) plus custom payloads.
 
 ### Cons
+* **Hides Core Networking Concepts:** Abstracting everything into 1 line hides ARP resolution, Ethernet/IP/TCP headers, and checksum math that every network engineer should eventually learn under the hood.
 * **Admin / Root Required:** Raw packet injection (`packetcraft`) requires Administrator rights on Windows (or `sudo` on Linux/macOS).
 * **Requires Npcap / libpcap:** Because `packetcraft` wraps `gopacket/pcap`, Windows users must have [Npcap](https://npcap.com) installed and CGO enabled.
 * **IPv4 Only (Currently):** Raw packet crafting currently targets IPv4 networks and standard `.1` gateway setups.
