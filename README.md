@@ -37,7 +37,7 @@ package main
 
 import (
 	"fmt"
-	"GITHUB_DOMAIN/DevJiyad/Netx/netx"
+	"github.com/DevJiyad/Netx/netx"
 )
 
 func main() {
